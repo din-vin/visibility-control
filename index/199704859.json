@@ -146,13 +146,6 @@
     "full_name": "dinavinter/gigya-nSS",
     "private": false
   },
-  "gigya-test-page": {
-    "id": 194562655,
-    "node_id": "MDEwOlJlcG9zaXRvcnkxOTQ1NjI2NTU=",
-    "name": "gigya-test-page",
-    "full_name": "dinavinter/gigya-test-page",
-    "private": false
-  },
   "GoJS": {
     "id": 379387964,
     "node_id": "MDEwOlJlcG9zaXRvcnkzNzkzODc5NjQ=",
@@ -291,13 +284,6 @@
     "node_id": "R_kgDOIMaMsw",
     "name": "probot-oai",
     "full_name": "dinavinter/probot-oai",
-    "private": false
-  },
-  "repo-agent-cds": {
-    "id": 1065060107,
-    "node_id": "R_kgDOP3uHCw",
-    "name": "repo-agent-cds",
-    "full_name": "dinavinter/repo-agent-cds",
     "private": false
   },
   "sap-customer-data-cloud-accelerator": {
