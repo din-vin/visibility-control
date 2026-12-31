@@ -13,13 +13,6 @@
     "full_name": "statefork/docs",
     "private": false
   },
-  "machines": {
-    "id": 565194586,
-    "node_id": "R_kgDOIbAvWg",
-    "name": "machines",
-    "full_name": "statefork/machines",
-    "private": false
-  },
   "open-webui": {
     "id": 985093555,
     "node_id": "R_kgDOOrdVsw",
