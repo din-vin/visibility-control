@@ -40,12 +40,5 @@
     "name": "xstate",
     "full_name": "statefork/xstate",
     "private": false
-  },
-  "xstate-agents": {
-    "id": 942317410,
-    "node_id": "R_kgDOOCqfYg",
-    "name": "xstate-agents",
-    "full_name": "statefork/xstate-agents",
-    "private": false
   }
 }
