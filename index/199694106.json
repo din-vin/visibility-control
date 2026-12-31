@@ -27,20 +27,6 @@
     "full_name": "api-io/github-app-jwt",
     "private": false
   },
-  "ngx-query-builder-with-fb": {
-    "id": 631687770,
-    "node_id": "R_kgDOJabKWg",
-    "name": "ngx-query-builder-with-fb",
-    "full_name": "api-io/ngx-query-builder-with-fb",
-    "private": false
-  },
-  "openapi-bots": {
-    "id": 549953524,
-    "node_id": "R_kgDOIMef9A",
-    "name": "openapi-bots",
-    "full_name": "api-io/openapi-bots",
-    "private": false
-  },
   "ToolJet": {
     "id": 632604871,
     "node_id": "R_kgDOJbTIxw",
