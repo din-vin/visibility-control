@@ -6,20 +6,6 @@
     "full_name": "mcp-zon/mastra",
     "private": false
   },
-  "mcp-proxy-template": {
-    "id": 1047361679,
-    "node_id": "R_kgDOPm14jw",
-    "name": "mcp-proxy-template",
-    "full_name": "mcp-zon/mcp-proxy-template",
-    "private": false
-  },
-  "muppet-inspector": {
-    "id": 1047405197,
-    "node_id": "R_kgDOPm4ijQ",
-    "name": "muppet-inspector",
-    "full_name": "mcp-zon/muppet-inspector",
-    "private": false
-  },
   "open-webSearch": {
     "id": 1048096512,
     "node_id": "R_kgDOPnivAA",
