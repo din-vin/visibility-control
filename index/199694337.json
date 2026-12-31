@@ -41,13 +41,6 @@
     "full_name": "dyn-poc/gigya-android-sdk",
     "private": false
   },
-  "github-fundamentals-dinavinter": {
-    "id": 850357883,
-    "node_id": "R_kgDOMq9uew",
-    "name": "github-fundamentals-dinavinter",
-    "full_name": "dyn-poc/github-fundamentals-dinavinter",
-    "private": false
-  },
   "google-one-tap-ifram": {
     "id": 628075999,
     "node_id": "R_kgDOJW-t3w",
@@ -67,20 +60,6 @@
     "node_id": "R_kgDOJbQxiw",
     "name": "openblocks",
     "full_name": "dyn-poc/openblocks",
-    "private": false
-  },
-  "rp.gigya-gidp": {
-    "id": 566183292,
-    "node_id": "R_kgDOIb9FfA",
-    "name": "rp.gigya-gidp",
-    "full_name": "dyn-poc/rp.gigya-gidp",
-    "private": false
-  },
-  "test": {
-    "id": 694479159,
-    "node_id": "R_kgDOKWTpNw",
-    "name": "test",
-    "full_name": "dyn-poc/test",
     "private": false
   },
   "ToolJet": {
