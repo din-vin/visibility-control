@@ -1,11 +1,4 @@
 {
-  "books": {
-    "id": 912845828,
-    "node_id": "R_kgDONmjsBA",
-    "name": "books",
-    "full_name": "cdc-btp/books",
-    "private": false
-  },
   "btp-user-management-microservice": {
     "id": 911609119,
     "node_id": "R_kgDONlYNHw",
